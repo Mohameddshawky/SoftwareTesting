@@ -1,0 +1,7 @@
+bin/
+.vscode/
+.cursor/
+*.class
+.DS_Store
+*.jar
+!lib/*.jar
